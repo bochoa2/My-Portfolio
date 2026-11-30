@@ -1,7 +1,8 @@
 
 <h1>Hi, I'm Briitney!</h1>
 <h2>Welcome to My Portfolio</h2>
-  I am an Information Systems graduate currently pursuing a Master of Science in Cybersecurity at Kennesaw State University. I am CompTIA Security+ certified and have professional experience in risk management, incident reporting, investigations, and policy enforcement.
+
+I am an Information Systems graduate currently pursuing a Master of Science in Cybersecurity at Kennesaw State University. I am CompTIA Security+ certified and have professional experience in risk management, incident reporting, investigations, and policy enforcement.
 
 My goal is to leverage my technical knowledge and professional experience to help organizations strengthen their security posture and mitigate risks.
 <h2>Education & Certifications</h2>
@@ -15,7 +16,8 @@ CompTIA Security+
 
 Google Cybersecurity Professional Certificate
 <a href="https://coursera.org/share/c9f7437d2cdde9994c40a5a9bf0ffd6b">Google Cybersecurity Certificate</a> 
-  <h2> Technical Skills</h2>
+<h2> Technical Skills</h2>
+
 - Programming & Databases: Python, SQL, Bash
 
 - Operating Systems: Windows, Linux
@@ -41,11 +43,6 @@ Project showing how I applied filters to SQL queries
 
 <h2>Connect with me</h2>
 
-
-[<img align="left" alt="JoshMadakor | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
-
-
-[linkedin]: www.linkedin.com/in/brittney-ochoa-1a0134252
 <a href="https://www.linkedin.com/in/brittney-ochoa-1a0134252/ ">Linkedin Profile</a> 
 
 
