@@ -28,12 +28,23 @@ Google Cybersecurity Professional Certificate
 
 - Security Operations: Network traffic analysis, digital forensics, incident documentation
 <h2>Areas of Interest</h2>
-- Security Operations
-- Vulnerability Managment
+## Areas of Interest
+
+- Cyber Threat Analysis & Intelligence
+- Security Operations (SOC)
+- Threat Detection & Incident Response
+- Vulnerability Management
 - Digital Forensics
+- Governance, Risk & Compliance (GRC)
 - Information Technology
 <h2>Projects</h2>
-This portfolio showcases my hands-on cybersecurity projects, academic research, and practical security assessments.
+## Projects
+
+This portfolio showcases my hands-on cybersecurity
+projects, academic research, and practical security
+analysis. My projects demonstrate skills in threat
+detection, network traffic analysis, digital forensics,
+risk assessment, and security operations.
 
 <a href="https://docs.google.com/document/d/10b7Xc1N2C1mggKY5iu_YlxhbIjWjQWVCety_L2eNzHg/edit?usp=sharing&resourcekey=0-2UhNXoDiB9VP1vKrbQ8hQg"> SQL Project</a>
 
