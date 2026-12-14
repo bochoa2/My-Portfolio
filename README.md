@@ -16,17 +16,7 @@ CompTIA Security+
 
 Google Cybersecurity Professional Certificate
 <a href="https://coursera.org/share/c9f7437d2cdde9994c40a5a9bf0ffd6b">Google Cybersecurity Certificate</a> 
-<h2> Technical Skills</h2>
 
-- Programming & Databases: Python, SQL, Bash
-
-- Operating Systems: Windows, Linux
-
-- Security Tools: Wireshark, Nmap, Autopsy, Bandit
-
-- Risk & Compliance: Risk assessments, NIST RMF, security controls, disaster recovery planning
-
-- Security Operations: Network traffic analysis, digital forensics, incident documentation
 <h2>Areas of Interest</h2>
 
 - Cyber Threat Analysis & Intelligence
@@ -36,6 +26,14 @@ Google Cybersecurity Professional Certificate
 - Digital Forensics
 - Governance, Risk & Compliance (GRC)
 - Information Technology
+  <h2>Technical Skills</h2>
+
+- **Cybersecurity:** Threat Analysis, Digital Forensics, Network Security
+- **Security Tools:** Wireshark, Autopsy, Redline, HxD, Nmap
+- **Risk & Compliance:** Risk Assessment, Security Controls, Disaster Recovery
+- **Programming:** Python, SQL, Bash
+- **Operating Systems:** Windows, Linux
+
 <h2>Projects</h2>
 
 This portfolio showcases my hands-on cybersecurity
