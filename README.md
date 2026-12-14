@@ -45,6 +45,12 @@ analysis. My projects demonstrate skills in threat
 detection, network traffic analysis, digital forensics,
 risk assessment, and security operations.
 
+  ### [Network Traffic Analysis and Filtering](https://github.com/bochoa2/Network-Traffic-Analysis-and-Filtering)
+Conducted network traffic analysis using Wireshark, tcpdump, and Xplico to capture and filter packets, examine network protocols, and develop practical security investigation skills.
+
+**Skills:** Network Security, Packet Analysis, Traffic Filtering, SOC Analysis, Threat Analysis
+
+**Tools:** Wireshark, tcpdump, Xplico
 <a href="https://docs.google.com/document/d/10b7Xc1N2C1mggKY5iu_YlxhbIjWjQWVCety_L2eNzHg/edit?usp=sharing&resourcekey=0-2UhNXoDiB9VP1vKrbQ8hQg"> SQL Project</a>
 
 
