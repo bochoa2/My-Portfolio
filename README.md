@@ -58,7 +58,13 @@ Conducted research on Clop, TorrentLocker, and Maze ransomware, examining attack
 **Skills:** Cyber Threat Analysis, Malware Research, Digital Forensics, Incident Response, Risk Assessment
 
 **Technologies Researched:** Volatility, volGPT, FFRecovery
+### [Digital Forensics and Threat Investigation](https://github.com/bochoa2/Digital-Forensics_Investigation/blob/main/README.md)
 
+Conducted hands-on digital forensic investigations involving memory analysis, USB disk image examination, process analysis, digital evidence recovery, and corrupted file restoration.
+
+**Skills:** Digital Forensics, Cyber Threat Analysis, Memory Forensics, Evidence Recovery, Network Artifact Analysis, DFIR
+
+**Tools:** Autopsy, Redline, HxD, 7-Zip, Microsoft Excel
 Project showing how I applied filters to SQL queries
 
 
