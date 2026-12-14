@@ -28,7 +28,6 @@ Google Cybersecurity Professional Certificate
 
 - Security Operations: Network traffic analysis, digital forensics, incident documentation
 <h2>Areas of Interest</h2>
-## Areas of Interest
 
 - Cyber Threat Analysis & Intelligence
 - Security Operations (SOC)
