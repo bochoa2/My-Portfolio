@@ -38,7 +38,6 @@ Google Cybersecurity Professional Certificate
 - Governance, Risk & Compliance (GRC)
 - Information Technology
 <h2>Projects</h2>
-Projects
 
 This portfolio showcases my hands-on cybersecurity
 projects, academic research, and practical security
