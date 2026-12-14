@@ -50,7 +50,7 @@ Conducted network traffic analysis using Wireshark, tcpdump, and Xplico to captu
 **Skills:** Network Security, Packet Analysis, Traffic Filtering, SOC Analysis, Threat Analysis
 
 **Tools:** Wireshark, tcpdump, Xplico
-<a href="https://docs.google.com/document/d/10b7Xc1N2C1mggKY5iu_YlxhbIjWjQWVCety_L2eNzHg/edit?usp=sharing&resourcekey=0-2UhNXoDiB9VP1vKrbQ8hQg"> SQL Project</a>
+
 ### [Ransomware Threat Analysis and Digital Forensics](https://github.com/bochoa2/Ransomware-Threat-Analysis)
 
 Conducted research on Clop, TorrentLocker, and Maze ransomware, examining attack vectors, threat behavior, digital forensic investigation techniques, and mitigation strategies through scholarly research and real-world case studies.
@@ -66,7 +66,13 @@ Conducted hands-on digital forensic investigations involving memory analysis, US
 
 **Tools:** Autopsy, Redline, HxD, 7-Zip, Microsoft Excel
 Project showing how I applied filters to SQL queries
+### [Disaster Recovery and Business Continuity](https://github.com/bochoa2/Disaster-Recovery-and-Business-Continuity/blob/main/README.md)
 
+Developed a comprehensive disaster recovery and business continuity plan for a simulated fintech organization, addressing operational risks, security controls, backup procedures, recovery strategies, and organizational resilience.
+
+**Skills:** Governance, Risk and Compliance (GRC), Disaster Recovery Planning, Business Continuity, Risk Mitigation, IT Governance, Incident Response Planning
+
+**Concepts:** RTO, RPO, Hot Site Recovery, Tabletop Exercises, Security Controls, Failover Testing
 
 <h2>Connect with me</h2>
 
