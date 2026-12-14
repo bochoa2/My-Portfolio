@@ -52,7 +52,13 @@ Conducted network traffic analysis using Wireshark, tcpdump, and Xplico to captu
 
 **Tools:** Wireshark, tcpdump, Xplico
 <a href="https://docs.google.com/document/d/10b7Xc1N2C1mggKY5iu_YlxhbIjWjQWVCety_L2eNzHg/edit?usp=sharing&resourcekey=0-2UhNXoDiB9VP1vKrbQ8hQg"> SQL Project</a>
+### [Ransomware Threat Analysis and Digital Forensics](https://github.com/bochoa2/Ransomware-Threat-Analysis)
 
+Conducted research on Clop, TorrentLocker, and Maze ransomware, examining attack vectors, threat behavior, digital forensic investigation techniques, and mitigation strategies through scholarly research and real-world case studies.
+
+**Skills:** Cyber Threat Analysis, Malware Research, Digital Forensics, Incident Response, Risk Assessment
+
+**Technologies Researched:** Volatility, volGPT, FFRecovery
 
 Project showing how I applied filters to SQL queries
 
